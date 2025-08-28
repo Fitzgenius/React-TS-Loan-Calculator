@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Open Sans", Arial, sans-serif;
+}
+
+html,
+body,
+#root,
+.app {
+    height: 100%;
+}
+
+body {
+    background: linear-gradient(
+        51deg,
+        rgba(215, 13, 107, 1) 18%,
+        rgba(50, 63, 123, 1) 76%
+    );
+}
+
+.app {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/********** Range Input Styles **********/
+/*Range Reset*/
+input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+    cursor: pointer;
+    width: 15rem;
+}
+
+/* Removes default focus */
+input[type="range"]:focus {
+    outline: none;
+}
+
+/***** Chrome, Safari, Opera and Edge Chromium styles *****/
+/* slider track */
+input[type="range"]::-webkit-slider-runnable-track {
+    background-color: #ffe6f0;
+    border-radius: 0.5rem;
+    height: 0.5rem;
+}
+
+/* slider thumb */
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none; /* Override default look */
+    appearance: none;
+    margin-top: -12px; /* Centers thumb on the track */
+
+    /*custom styles*/
+    background-color: #ff0064;
+    height: 2rem;
+    width: 2rem;
+    border-radius: 50%;
+    border: #ff7bb7 6px solid;
+}
+
+/******** Firefox styles ********/
+/* slider track */
+input[type="range"]::-moz-range-track {
+    background-color: #ffe6f0;
+    border-radius: 0.5rem;
+    height: 0.5rem;
+}
+
+/* slider thumb */
+input[type="range"]::-moz-range-thumb {
+    border: none; /*Removes extra border that FF applies*/
+    border-radius: 0; /*Removes default border-radius that FF applies*/
+
+    /*custom styles*/
+    background-color: #ff0064;
+    height: 2rem;
+    width: 2rem;
+    border-radius: 50%;
+    border: #ff7bb7 6px solid;
+}

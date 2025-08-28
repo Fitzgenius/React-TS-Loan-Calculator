@@ -1,0 +1,84 @@
+#calculator {
+    background: #fff;
+    width: 350px;
+    border-radius: 10px;
+    padding-top: 40px;
+    @media (max-width: 500px) {
+        width: 100%;
+    }
+    .field-container {
+        padding: 0 40px;
+        margin-bottom: 30px;
+        text-align: center;
+        .field-label {
+            font-size: 15px;
+            .field-unit {
+                color: #999;
+                font-size: 25px;
+                font-weight: lighter;
+            }
+        }
+        .range-input {
+            margin-top: 18px;
+            position: relative;
+            input {
+                width: 100%;
+            }
+            .bars-container {
+                position: absolute;
+                display: flex;
+                justify-content: space-between;
+                width: 80%;
+                left: 10%;
+                top: -12px;
+                z-index: 1;
+                .range-slider-bar {
+                    width: 10px;
+                    height: 40px;
+                    background-color: #ffe6f0;
+                    display: block;
+                    border-radius: 10px;
+                }
+            }
+        }
+    }
+    .repayment-interest {
+        display: flex;
+        justify-content: space-between;
+        gap: 40px;
+        background-color: #f5f5f5;
+        padding: 15px 40px 20px 40px;
+        @media (max-width: 500px) {
+            flex-direction: column;
+            gap: 20px;
+        }
+        div {
+            font-size: 35px;
+            font-weight: lighter;
+            color: #999;
+            text-align: center;
+            > span {
+                display: block;
+                font-size: 11px;
+                color: #000;
+            }
+        }
+    }
+    .actions {
+        background: #000;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        display: flex;
+        padding: 40px;
+        justify-content: center;
+        button {
+            border: 0;
+            border-radius: 10px;
+            background: #ff0066;
+            color: #fff;
+            font-size: 18px;
+            padding: 25px 40px; 
+            width: 100%;
+        }
+    }
+}
